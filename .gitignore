@@ -1,0 +1,4 @@
+# Local-only teammate alias file (if you ever add one) — never commit colleague handles.
+people.local.*
+*.local.json
+.DS_Store
